@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrtion| Diamond Saloon</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="index.html">Home</a>
+    <section id="registration">
+
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" required>
+
+        <label for="service">Select Service</label>
+        <select id="service" required>
+            <option value="">Choose a service</option>
+            <option>Haircut</option>
+            <option>Facial</option>
+            <option>Hair Spa</option>
+            <option>Hair Colour</option>
+            <option>Massage</option>
+            <option>Bridal Makeup</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Preferred Time</label>
+        <input type="time" id="time"
+               min="10:30" max="21:30" required>
+
+        <button type="submit">
+            Submit via WhatsApp
+        </button>
+
+    </form>
+
+</section>
+    <script src="saloon.js"></script>
+</body>
+</html>
